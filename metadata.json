@@ -1,0 +1,8 @@
+{
+  "name": "哈利波特的神奇日记本",
+  "description": "小哈利波特在汤姆里德尔的笔记上写字，停笔等一会儿，刚写下去的字会慢慢消失。一行新的手写体从纸面上浮出来，像是另一头的汤姆里德尔给哈利的回信。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

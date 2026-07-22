@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-zhi-mang {
+  font-family: 'Zhi Mang Xing', cursive, sans-serif;
+}
+
+.font-ma-shan {
+  font-family: 'Ma Shan Zheng', cursive, sans-serif;
+}
